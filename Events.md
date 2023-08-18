@@ -51,3 +51,76 @@ Value-2 = [X,Y,Time in miliseconds]'
 'Value-1 = 1 ,
 Value-2 = 250,250,500'
 ***
+> ## Play Sounds
+
+Allows you to play sounds from a track 
+
+'Value-1 = [File path]
+Value-2 = [none]'
+
+> Example
+
+'Value-1 = assets/sounds/ExampleSound.ogg ,
+Value-2 = '
+***
+> ## Camera Follow
+
+Allows the camera to move to a specific Camera Point. Camera points you create in a scene. 
+
+'Value-1 = [Camera Point ID]
+Value-2 = [Move Time in miliseconds]'
+
+> Example
+
+'Value-1 = 1 ,
+Value-2 = 250'
+***
+> ## Object Visibility
+
+Allows you to hide or show objects with a specific ID
+
+'Value-1 = [Object ID]
+Value-2 = [(Show/Hide),FadeTime in miliseconds]'
+
+> Example
+
+'Value-1 = 1,
+Value-2 = show,250'
+***
+> ## Object Color
+
+Allows you to recolor an object to a specific color
+
+'Value-1 = [Object ID]
+Value-2 = [RGB Colors]'
+
+> Example
+
+'Value-1 = 1,
+Value-2 = 255,182,0'
+***
+> ## Object Effect
+
+Allows you to give a specific effect with specific parameters to an object with a specific ID
+
+'Value-1 = [Object ID]
+Value-2 = [Effect,Parametr Name,Parametr Value]'
+
+> Example
+
+'Value-1 = 1,
+Value-2 = Bloom,exponent,1.5'
+***
+> ## Screen BumpLight
+
+Allows you to give a specific effect with specific parameters to an object with a specific ID
+
+'Value-1 = [Duration in miliseconds]
+Value-2 = [RGB colors]'
+
+> Example
+
+'Value-1 = 250,
+Value-2 = 255,182,0'
+***
+
