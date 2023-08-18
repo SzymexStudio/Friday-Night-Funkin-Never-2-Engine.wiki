@@ -123,4 +123,16 @@ Value-2 = [RGB colors]'
 'Value-1 = 250,
 Value-2 = 255,182,0'
 ***
+> ## Animation (UNCONFIRMED)
+
+Allows you to create animations from objects on the stage 
+
+'Value-1 = [Animation File path]
+Value-2 = [none]'
+
+> Example
+
+'Value-1 = assets/animations/example.anim,
+Value-2 = '
+***
 
