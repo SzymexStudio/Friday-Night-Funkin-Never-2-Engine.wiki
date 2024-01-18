@@ -13,6 +13,20 @@ Value-2 = [FadeTime (in seconds) ]`
 `Value-1 = hide ,
 Value-2 = 0.5`
 ***
+>  ## Hud Rotate
+
+This effect allows you to rotate the entire screen without problems.
+
+> Syntax
+
+`Value-1 = [Degrees (this event rotates by the number of degrees specified DOES NOT SET.)]
+Value-2 = [Time (in Seconds)]`
+
+> Example
+
+`Value-1 = 90 ,
+Value-2 = 1.5`
+***
 > ## Zoom
 
 Allows you to zoom in or out of the camera.
