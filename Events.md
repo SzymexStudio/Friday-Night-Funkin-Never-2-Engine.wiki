@@ -1,17 +1,17 @@
 ***
->  ## Hud Visibility
+>  ## Hud Alpha
 
 Thanks to this effect, the entire hud interface disappears in a certain amount of time that you write in Value
 
 > Syntax
 
-`Value-1 = [Visibility (Show/Hide) ]
+`Value-1 = [Alpha Value]
 Value-2 = [FadeTime (in seconds) ]`
 
 > Example
 
-`Value-1 = hide ,
-Value-2 = 0.5`
+`Value-1 = 255,
+Value-2 = 1.5
 ***
 >  ## Hud Rotate
 
